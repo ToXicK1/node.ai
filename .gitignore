@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# SQLite runtime databases
+*.db
+*.sqlite3
+
+# Test & coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Data directories
+data/
